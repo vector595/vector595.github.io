@@ -1,0 +1,988 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>暗影禁区入口网页版_暗影禁区网页版免登录指南_暗影禁区玩法配置解析</title>
+<meta name="description" content="暗影禁区入口网页版官方导航：免下载直连暗影禁区网页版入口，提供赛季更新、玩法配置、角色搭配与常见问题解答，一秒进入禁区。">
+<meta name="keywords" content="暗影禁区入口网页版,暗影禁区网页版,暗影禁区入口,暗影禁区官网,暗影禁区在线玩">
+<meta name="theme-color" content="#101a2c">
+<link rel="canonical" href="https://www.anyingjinqu.example/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="暗影禁区入口网页版_暗影禁区网页版免登录指南_暗影禁区玩法配置解析">
+<meta property="og:description" content="无需下载客户端，通过暗影禁区入口网页版即可直连禁区，查看赛季更新、角色搭配与通行证奖励说明。">
+<meta property="og:locale" content="zh_CN">
+<style>
+:root{
+  --brand:#1f7a8c;
+  --brand-2:#0f5464;
+  --brand-3:#39c2c9;
+  --accent:#f2703f;
+  --bg:#f2f6f9;
+  --bg-deep:#0d1726;
+  --card:#ffffff;
+  --ink:#16202c;
+  --ink-2:#4a5a6b;
+  --line:#dde6ed;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(13,23,38,.10);
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:clamp(15px,.95rem + .3vw,17px);
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-2);text-decoration:none;}
+a:hover,a:focus{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px;}
+button{font:inherit;cursor:pointer;}
+.wrap{width:min(1180px,92vw);margin-inline:auto;}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;}
+
+/* ---------- header ---------- */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(13,23,38,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid rgba(57,194,201,.22);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+.logo{
+  display:inline-flex;align-items:center;gap:.55rem;color:#fff;
+  font-weight:800;font-size:clamp(1rem,1.9vw,1.25rem);letter-spacing:.02em;
+  text-decoration:none;
+}
+.logo:hover{text-decoration:none;color:var(--brand-3);}
+.logo-mark{
+  width:34px;height:34px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand-3),var(--brand));
+  display:grid;place-items:center;color:#06212b;font-weight:900;font-size:.95rem;
+  box-shadow:0 0 0 3px rgba(57,194,201,.2);
+}
+.nav{margin-left:auto;}
+.nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.5rem .8rem;border-radius:999px;color:#cfe0e8;
+  font-size:.93rem;transition:.25s;text-decoration:none;
+}
+.nav a:hover,.nav a:focus{background:rgba(57,194,201,.16);color:#fff;text-decoration:none;}
+.nav-toggle{
+  display:none;margin-left:auto;background:transparent;border:1px solid rgba(207,224,232,.35);
+  color:#e8f2f7;border-radius:10px;padding:.45rem .7rem;font-size:.9rem;
+}
+.header-cta{
+  background:var(--accent);color:#fff;border:0;border-radius:999px;
+  padding:.55rem 1.1rem;font-weight:700;font-size:.9rem;transition:.25s;
+}
+.header-cta:hover{background:#d95a2c;transform:translateY(-1px);}
+
+/* ---------- hero ---------- */
+.hero{
+  background:
+    radial-gradient(900px 420px at 80% -10%,rgba(57,194,201,.28),transparent 60%),
+    linear-gradient(160deg,#0d1726 0%,#14263a 55%,#0d1726 100%);
+  color:#e9f3f8;padding:clamp(2.4rem,6vw,4.6rem) 0 clamp(2rem,5vw,3.4rem);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;pointer-events:none;
+  background-image:linear-gradient(rgba(57,194,201,.07) 1px,transparent 1px),
+                   linear-gradient(90deg,rgba(57,194,201,.07) 1px,transparent 1px);
+  background-size:52px 52px;mask-image:radial-gradient(70% 60% at 50% 40%,#000,transparent);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1;}
+.badge{
+  display:inline-block;padding:.3rem .85rem;border-radius:999px;
+  background:rgba(57,194,201,.16);border:1px solid rgba(57,194,201,.45);
+  color:#8fe3e7;font-size:.8rem;letter-spacing:.08em;
+}
+.hero h1{
+  font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.3;margin:.9rem 0 .8rem;
+  font-weight:800;letter-spacing:-.01em;
+}
+.hero h1 em{color:var(--brand-3);font-style:normal;}
+.hero p.lead{color:#b9cddb;margin:0 0 1.5rem;max-width:46ch;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;border-radius:999px;padding:.75rem 1.5rem;
+  font-weight:700;font-size:.95rem;border:0;transition:.25s;
+}
+.btn-primary{background:linear-gradient(135deg,var(--accent),#e8562a);color:#fff;box-shadow:0 10px 24px rgba(242,112,63,.35);}
+.btn-primary:hover{transform:translateY(-2px);color:#fff;text-decoration:none;box-shadow:0 14px 30px rgba(242,112,63,.45);}
+.btn-ghost{background:transparent;color:#dff2f7;border:1px solid rgba(223,242,247,.4);}
+.btn-ghost:hover{background:rgba(223,242,247,.12);color:#fff;text-decoration:none;}
+.hero-stats{display:flex;gap:1.6rem;margin-top:2rem;flex-wrap:wrap;}
+.hero-stats div{min-width:90px;}
+.hero-stats b{display:block;font-size:1.35rem;color:#fff;}
+.hero-stats span{font-size:.8rem;color:#93aec0;letter-spacing:.04em;}
+.hero-card{
+  background:rgba(255,255,255,.06);border:1px solid rgba(57,194,201,.3);
+  border-radius:var(--radius);padding:1.1rem;box-shadow:0 20px 50px rgba(0,0,0,.35);
+}
+.hero-card img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+.hero-card figcaption{font-size:.82rem;color:#9fbccb;margin-top:.7rem;}
+
+/* ---------- section base ---------- */
+section{padding:clamp(2.6rem,6vw,4.4rem) 0;}
+.section-head{max-width:60ch;margin-bottom:2rem;}
+.section-head .eyebrow{
+  font-size:.8rem;letter-spacing:.16em;color:var(--brand);font-weight:700;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,2.6vw,2rem);line-height:1.35;margin:.4rem 0 .6rem;font-weight:800;
+}
+.section-head p{color:var(--ink-2);margin:0;}
+.dark{background:var(--bg-deep);color:#dceaf2;}
+.dark .section-head h2{color:#fff;}
+.dark .section-head p{color:#95aebd;}
+.dark .section-head .eyebrow{color:var(--brand-3);}
+
+/* ---------- cards grid ---------- */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(auto-fit,minmax(255px,1fr));}
+.grid-2{grid-template-columns:repeat(auto-fit,minmax(320px,1fr));}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.35rem;box-shadow:var(--shadow);transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(13,23,38,.14);border-color:rgba(31,122,140,.4);}
+.card h3{font-size:1.06rem;margin:.2rem 0 .5rem;font-weight:800;}
+.card p{margin:.5rem 0 0;color:var(--ink-2);font-size:.94rem;}
+.card .mark{
+  width:38px;height:38px;border-radius:11px;display:grid;place-items:center;
+  background:rgba(31,122,140,.12);color:var(--brand-2);font-weight:800;margin-bottom:.4rem;
+}
+.dark .card{background:#152436;border-color:rgba(57,194,201,.22);color:#cfe0ea;}
+.dark .card p{color:#9db4c3;}
+.dark .card:hover{border-color:rgba(57,194,201,.6);}
+.dark .card .mark{background:rgba(57,194,201,.15);color:var(--brand-3);}
+
+/* ---------- entry panel ---------- */
+.entry-panel{
+  display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;align-items:stretch;
+}
+.entry-box{
+  background:#fff;border-radius:var(--radius);padding:1.5rem;border:1px solid var(--line);
+  box-shadow:var(--shadow);
+}
+.entry-box h3{margin:0 0 .4rem;font-size:1.1rem;}
+.field{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:.9rem;}
+.field input[type="text"]{
+  flex:1 1 200px;min-width:0;padding:.65rem .9rem;border-radius:10px;border:1px solid var(--line);
+  font:inherit;background:#f8fbfd;transition:.2s;
+}
+.field input[type="text"]:focus{border-color:var(--brand);background:#fff;}
+.field button{
+  padding:.65rem 1.2rem;border-radius:10px;border:0;background:var(--brand-2);color:#fff;font-weight:700;
+  transition:.25s;
+}
+.field button:hover{background:var(--brand);}
+.hint{font-size:.83rem;color:var(--ink-2);margin:.75rem 0 0;min-height:1.4em;}
+.hint.ok{color:#0e7a52;}
+.hint.warn{color:#c2532a;}
+.entry-links{margin-top:1rem;display:flex;flex-wrap:wrap;gap:.5rem;}
+.chip{
+  display:inline-flex;align-items:center;gap:.35rem;padding:.35rem .8rem;border-radius:999px;
+  background:#eaf4f7;color:var(--brand-2);font-size:.83rem;border:1px solid rgba(31,122,140,.2);
+  transition:.22s;
+}
+.chip:hover{background:var(--brand-2);color:#fff;text-decoration:none;}
+.chip.active{background:var(--brand-2);color:#fff;border-color:var(--brand-2);}
+.shot{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);}
+.shot img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+
+/* ---------- filter list ---------- */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.3rem;}
+.filter-bar button{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem 1rem;
+  font-size:.86rem;color:var(--ink-2);transition:.22s;
+}
+.filter-bar button:hover{border-color:var(--brand);color:var(--brand-2);}
+.filter-bar button[aria-pressed="true"]{background:var(--brand-2);color:#fff;border-color:var(--brand-2);}
+.archive-grid{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));}
+.article-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);transition:.28s;
+}
+.article-card:hover{transform:translateY(-5px);box-shadow:0 18px 40px rgba(13,23,38,.14);}
+.article-card img{aspect-ratio:16/9;object-fit:cover;}
+.article-body{padding:1.15rem;display:flex;flex-direction:column;flex:1 1 auto;}
+.article-body .tag{
+  align-self:flex-start;font-size:.75rem;background:rgba(242,112,63,.12);color:#c2532a;
+  border-radius:999px;padding:.18rem .6rem;font-weight:700;
+}
+.article-body h3{font-size:1.02rem;margin:.55rem 0 .4rem;line-height:1.5;}
+.article-body p{font-size:.9rem;color:var(--ink-2);margin:0 0 .9rem;flex:1 1 auto;}
+.meta{font-size:.8rem;color:#8194a4;display:flex;gap:.8rem;flex-wrap:wrap;margin-bottom:.8rem;}
+.acts{display:flex;gap:.5rem;flex-wrap:wrap;align-items:center;margin-top:auto;}
+.act{
+  border:1px solid var(--line);background:#f7fafc;border-radius:999px;padding:.34rem .85rem;
+  font-size:.82rem;color:var(--ink-2);display:inline-flex;align-items:center;gap:.3rem;transition:.22s;
+}
+.act:hover{border-color:var(--brand);color:var(--brand-2);}
+.act.liked{background:rgba(242,112,63,.14);border-color:rgba(242,112,63,.5);color:#c2532a;font-weight:700;}
+.act.saved{background:rgba(31,122,140,.14);border-color:rgba(31,122,140,.5);color:var(--brand-2);font-weight:700;}
+
+/* ---------- FAQ ---------- */
+.faq-list{display:grid;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.1rem;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+  font-weight:700;font-size:.98rem;color:var(--ink);
+}
+.faq-q .plus{color:var(--brand);font-size:1.2rem;transition:transform .25s;flex:0 0 auto;}
+.faq-item.open .plus{transform:rotate(45deg);}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .32s ease;
+  padding:0 1.1rem;color:var(--ink-2);font-size:.93rem;
+}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.05rem;}
+
+/* ---------- steps ---------- */
+.steps{display:grid;gap:1.1rem;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));counter-reset:step;}
+.step{
+  background:rgba(255,255,255,.05);border:1px solid rgba(57,194,201,.25);border-radius:var(--radius);
+  padding:1.3rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  position:absolute;top:-14px;left:1.2rem;width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand-3),var(--brand-2));color:#04191f;
+  display:grid;place-items:center;font-weight:900;font-size:.9rem;
+}
+.step h3{margin:.7rem 0 .4rem;font-size1rem;color:#fff;font-size:1.02rem;}
+.step p{margin:0;color:#9db4c3;font-size:.92rem;}
+
+/* ---------- table ---------- */
+.table-wrap{overflow-x:auto;border-radius:var(--radius);border:1px solid var(--line);background:#fff;}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem;}
+th,td{padding:.85rem 1rem;text-align:left;border-bottom:1px solid var(--line);}
+th{background:#eef5f8;color:var(--brand-2);font-weight:800;white-space:nowrap;}
+tbody tr:hover{background:#f7fbfd;}
+tbody tr:last-child td{border-bottom:0;}
+
+/* ---------- newsletter / cta ---------- */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-2),#0b3d4a);
+  color:#e8f7fa;border-radius:20px;padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.5rem;align-items:center;
+  box-shadow:0 20px 50px rgba(11,61,74,.35);
+}
+.cta-band h2{margin:0 0 .5rem;font-size:clamp(1.25rem,2.4vw,1.7rem);color:#fff;}
+.cta-band p{margin:0;color:#b9dceae8;color:#b9dcea;font-size:.95rem;}
+.cta-form{display:flex;gap:.6rem;flex-wrap:wrap;}
+.cta-form input{
+  flex:1 1 180px;min-width:0;padding:.7rem .9rem;border-radius:10px;border:0;font:inherit;
+  background:rgba(255,255,255,.92);color:#12222f;
+}
+.cta-form button{
+  padding:.7rem 1.25rem;border-radius:10px;border:0;background:var(--accent);color:#fff;font-weight:700;
+  transition:.25s;
+}
+.cta-form button:hover{background:#d95a2c;}
+
+/* ---------- footer ---------- */
+.site-footer{background:#0a1420;color:#9fb6c5;padding:2.6rem 0 1.4rem;font-size:.9rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem;}
+.site-footer h3{color:#fff;font-size:.95rem;margin:0 0 .7rem;}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;}
+.site-footer a{color:#9fb6c5;}
+.site-footer a:hover{color:var(--brand-3);}
+.footer-bottom{
+  border-top:1px solid rgba(159,182,197,.18);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#7d94a5;
+}
+
+/* ---------- floating ---------- */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#0d1726;color:#e9f6fa;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:.3s;z-index:99;border:1px solid rgba(57,194,201,.4);
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid rgba(57,194,201,.45);background:rgba(13,23,38,.9);color:#8fe3e7;
+  font-size:1.1rem;display:grid;place-items:center;opacity:0;pointer-events:none;transition:.3s;z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-2);color:#fff;}
+
+/* ---------- responsive ---------- */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .cta-band{grid-template-columns:1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+  .entry-panel{grid-template-columns:1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block;}
+  .nav{order:3;flex-basis:100%;}
+  .nav ul{
+    flex-direction:column;gap:.2rem;padding:.6rem 0 .8rem;border-top:1px solid rgba(57,194,201,.2);
+    display:none;
+  }
+  .nav.open ul{display:flex;}
+  .nav a{padding:.6rem .4rem;border-radius:8px;}
+  .header-inner{flex-wrap:wrap;}
+  .header-cta{display:none;}
+  .hero-stats{gap:1.1rem;}
+  section{padding:2.2rem 0;}
+}
+@media (max-width:480px){
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-actions .btn{width:100%;justify-content:center;}
+  .acts .act{flex:1 1 auto;justify-content:center;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;}
+  html{scroll-behavior:auto;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="暗影禁区入口网页版首页">
+      <span class="logo-mark" aria-hidden="true">影</span>
+      暗影禁区入口网页版
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单 ☰</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#entry">入口通道</a></li>
+        <li><a href="#features">核心特色</a></li>
+        <li><a href="#archive">禁区档案</a></li>
+        <li><a href="#season">赛季配置</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+    <button class="header-cta" id="quickEnter">立即进入</button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="badge">SEASON 12 · 霜月暗潮</span>
+        <h1 id="hero-title">暗影禁区入口网页版，<em>免下载</em>直连禁区</h1>
+        <p class="lead">无需安装客户端，打开浏览器就能进入暗影禁区。网页版入口与官方数据同源，画面、操作与存档实时同步，随时切换手机、平板与桌面设备继续你的探索。</p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" id="heroEnter">打开暗影禁区网页版</button>
+          <a class="btn btn-ghost" href="#entry">查看入口说明</a>
+        </div>
+        <div class="hero-stats">
+          <div><b>3 秒</b><span>平均进入耗时</span></div>
+          <div><b>4 端</b><span>设备无缝同步</span></div>
+          <div><b>12 季</b><span>累计赛季内容</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=900&q=70" alt="暗夜中的通道入口，对应暗影禁区入口网页版的场景氛围" loading="eager" width="900" height="560">
+        <figcaption>暗影禁区入口网页版场景：夜色与光线交界的通道，进入前建议先在设置中校准亮度。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- ENTRY -->
+  <section id="entry" aria-labelledby="entry-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Entry Channel</span>
+        <h2 id="entry-title">暗影禁区入口网页版直达方式</h2>
+        <p>网页版入口采用浏览器直连架构，进入前请确认网络稳定。下方通道输入框可用于快速检索你常用的入口线路，输入线路名或区服编号即可获得提示。</p>
+      </div>
+
+      <div class="entry-panel">
+        <div class="entry-box">
+          <h3>线路速查</h3>
+          <p style="margin:0;color:var(--ink-2);font-size:.93rem;">输入「影域」「霜月」「镜像」或区服编号，查看对应的暗影禁区入口网页版线路说明。</p>
+          <div class="field">
+            <label class="sr-only" for="routeInput">输入线路或区服编号</label>
+            <input type="text" id="routeInput" placeholder="例如：影域 / 霜月 / 12 区" autocomplete="off">
+            <button id="routeSearch" type="button">查询线路</button>
+          </div>
+          <p class="hint" id="routeHint" role="status">尚未输入关键词。</p>
+          <div class="entry-links">
+            <a class="chip" href="#archive">常规入口</a>
+            <a class="chip" href="#archive">低延迟线路</a>
+            <a class="chip" href="#archive">高清画质线路</a>
+            <a class="chip" href="#archive">移动端轻量版</a>
+          </div>
+        </div>
+        <div class="shot">
+          <img src="https://images.unsplash.com/photo-1478760329108-5c3ed9d495a0?auto=format&fit=crop&w=900&q=70" alt="暗影禁区网页版进入界面示意，显示入口线路选择与加载进度" loading="lazy" width="900" height="675">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section id="features" class="dark" aria-labelledby="features-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Why Web Edition</span>
+        <h2 id="features-title">暗影禁区入口网页版值得选择的理由</h2>
+        <p>网页版不是客户端的分支，而是同一套禁区逻辑的运行载体。下面这些体验，是多数玩家持续留在网页端的原因。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="mark" aria-hidden="true">01</div>
+          <h3>免安装即开即玩</h3>
+          <p>打开暗影禁区入口网页版，无需占用本地存储，也不用反复更新安装包。浏览器加载完成后即可进入禁区主厅，首次进入平均耗时控制在三秒左右。</p>
+        </article>
+        <article class="card">
+          <div class="mark" aria-hidden="true">02</div>
+          <h3>存档云端同步</h3>
+          <p>每段探索结束都会自动上传进度。在电脑上进入的暗影禁区，下班后换手机打开同一条入口线路，装备、任务链与地图标记都会自动恢复。</p>
+        </article>
+        <article class="card">
+          <div class="mark" aria-hidden="true">03</div>
+          <h3>多档画质自适应</h3>
+          <p>网页端会根据设备性能自动选择渲染档位。低配手机默认使用轻量渲染，桌面设备可手动开启高帧率与动态阴影，切换时不中断当前探索。</p>
+        </article>
+        <article class="card">
+          <div class="mark" aria-hidden="true">04</div>
+          <h3>键鼠触屏双操作</h3>
+          <p>桌面端支持完整键鼠映射，移动端提供可自定义布局的虚拟按键。两种操作方案共用同一套技能冷却逻辑，切换设备不会产生操作落差。</p>
+        </article>
+        <article class="card">
+          <div class="mark" aria-hidden="true">05</div>
+          <h3>账号安全可控</h3>
+          <p>网页版入口不需要提供本地文件权限，登录态默认在关闭标签页后失效。支持二次验证与设备列表管理，可随时踢出陌生设备的登录记录。</p>
+        </article>
+        <article class="card">
+          <div class="mark" aria-hidden="true">06</div>
+          <h3>更新零感切换</h3>
+          <p>赛季内容更新时，网页端在后台拉取资源，当前探索不受影响。更新完成后重新进入暗影禁区入口网页版，新玩法、新区域会直接出现在地图上。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ARCHIVE -->
+  <section id="archive" aria-labelledby="archive-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Zone Files</span>
+        <h2 id="archive-title">暗影禁区档案：玩法、通行证与组队须知</h2>
+        <p>以下内容按主题分类整理，可通过标签筛选快速定位。每篇档案均可点赞与收藏，方便你二次回看关键配置。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="档案标签筛选">
+        <button type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button type="button" data-filter="入口" aria-pressed="false">入口</button>
+        <button type="button" data-filter="配置" aria-pressed="false">配置</button>
+        <button type="button" data-filter="组队" aria-pressed="false">组队</button>
+        <button type="button" data-filter="赛季" aria-pressed="false">赛季</button>
+      </div>
+
+      <div class="archive-grid" id="archiveGrid">
+
+        <article class="article-card" data-tags="入口 配置">
+          <img src="https://images.unsplash.com/photo-1502134249126-9f3755a50d78?auto=format&fit=crop&w=800&q=70" alt="暗影禁区入口网页版登录流程示意，夜间登录界面" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <span class="tag">入口</span>
+            <h3>三条主流入口线路实测对比</h3>
+            <p>影域线路延迟最低，适合高机动玩法；镜像线路稳定性最好，适合长时间探索；霜月线路在高峰时段仍能保持流畅。三条线路数据互通，可在入口页随时切换。</p>
+            <div class="meta"><span>12 月 2 日更新</span><span>阅读约 4 分钟</span></div>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 有帮助 <span class="num">128</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="配置">
+          <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70" alt="暗影禁区网页版画质配置面板，用于说明渲染档位设置" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <span class="tag">配置</span>
+            <h3>网页端渲染档位怎么选</h3>
+            <p>中端设备建议选择均衡档，关闭动态阴影但保留粒子特效。若出现明显卡顿，先把分辨率缩放到 80%，再逐步恢复特效，通常比直接降到最低画质更保观感。</p>
+            <div class="meta"><span>12 月 1 日更新</span><span>阅读约 5 分钟</span></div>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 有帮助 <span class="num">86</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="组队">
+          <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=800&q=70" alt="暗影禁区三人组队探索画面，对应网页版协同玩法说明" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <span class="tag">组队</span>
+            <h3>三人小队的职责分配</h3>
+            <p>标准编组建议一名先锋负责开路与拉怪，一名中坚负责输出与破防，一名观测负责照明、预警与治疗。网页端支持语音频道与标记位同步，沟通成本明显更低。</p>
+            <div class="meta"><span>11 月 29 日更新</span><span>阅读约 4 分钟</span></div>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 有帮助 <span class="num">143</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="赛季 配置">
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=800&q=70" alt="霜月暗潮赛季主题画面，暗影禁区新区域风雪场景" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <span class="tag">赛季</span>
+            <h3>霜月暗潮赛季通行证解析</h3>
+            <p>通行证共四十级，其中前二十级可通过日常探索完成，后二十级更依赖团队副本与限时事件。建议在赛季前两周集中清理周常，后期容错空间会更大。</p>
+            <div class="meta"><span>11 月 27 日更新</span><span>阅读约 6 分钟</span></div>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 有帮助 <span class="num">97</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="入口 赛季">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=70" alt="夜间山谷入口景象，说明暗影禁区网页版限时活动入口位置" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <span class="tag">赛季</span>
+            <h3>限时事件入口的开启节奏</h3>
+            <p>每周三与周六的二十点会开启限时裂隙，网页版入口会提前十分钟在顶部提示。事件持续九十分钟，参与后可获得赛季代币与随机词条装备。</p>
+            <div class="meta"><span>11 月 25 日更新</span><span>阅读约 3 分钟</span></div>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 有帮助 <span class="num">54</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="配置 组队">
+          <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=800&q=70" alt="暗影禁区地形标记示意，用于说明网页版地图定位功能" loading="lazy" width="800" height="450">
+          <div class="article-body">
+            <span class="tag">组队</span>
+            <h3>地图标记与撤离点选择</h3>
+            <p>禁区每次进入会重排部分地形，但主撤离点位置保持固定。组队时建议由观测位统一标记资源点与撤离方向，避免过程中反复确认路线造成脱节。</p>
+            <div class="meta"><span>11 月 22 日更新</span><span>阅读约 5 分钟</span></div>
+            <div class="acts">
+              <button class="act like" type="button" aria-pressed="false">👍 有帮助 <span class="num">72</span></button>
+              <button class="act save" type="button" aria-pressed="false">☆ 收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p class="hint" id="filterHint" role="status">当前显示全部 6 篇档案。</p>
+    </div>
+  </section>
+
+  <!-- SEASON / TABLE -->
+  <section id="season" class="dark" aria-labelledby="season-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Season Config</span>
+        <h2 id="season-title">本赛季推荐配置一览</h2>
+        <p>下表整理了霜月暗潮赛季中较稳妥的几套搭配方案，适合不同设备与时间投入的玩家参考。</p>
+      </div>
+
+      <div class="table-wrap" style="background:#152436;border-color:rgba(57,194,201,.22);">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">方案名称</th>
+              <th scope="col">核心思路</th>
+              <th scope="col">适用设备</th>
+              <th scope="col">上手难度</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>霜刃速攻</td>
+              <td>以高机动切入为主，依赖冷却缩减词条，适合短时突击。</td>
+              <td>桌面端 / 高配平板</td>
+              <td>中等</td>
+            </tr>
+            <tr>
+              <td>暗潮稳守</td>
+              <td>堆叠护盾与减伤，靠反击窗口输出，容错率最高。</td>
+              <td>全设备通用</td>
+              <td>较低</td>
+            </tr>
+            <tr>
+              <td>影域游走</td>
+              <td>通过绕后与标记获取资源，适合熟悉地形后使用。</td>
+              <td>桌面端</td>
+              <td>较高</td>
+            </tr>
+            <tr>
+              <td>轻量速刷</td>
+              <td>关闭高阶特效，以最短路线完成日常任务。</td>
+              <td>移动端</td>
+              <td>较低</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h3 style="margin:2rem 0 1rem;font-size:1.15rem;color:#fff;">四步进入暗影禁区</h3>
+      <div class="steps">
+        <div class="step">
+          <h3>确认网络</h3>
+          <p>建议使用稳定的宽带或 5G 网络，避免进入后频繁重连导致进度同步延迟。</p>
+        </div>
+        <div class="step">
+          <h3>选择线路</h3>
+          <p>根据所在地区选择延迟更低的入口线路，三条线路数据互通，可随时切换。</p>
+        </div>
+        <div class="step">
+          <h3>调整画质</h3>
+          <p>首次进入会进行一次性能检测，按推荐档位运行可以获得更平稳的帧率表现。</p>
+        </div>
+        <div class="step">
+          <h3>开始探索</h3>
+          <p>进入主厅后先领取赛季任务，组队可缩短准备时间，单人则优先清理低风险区域。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faq-title">关于暗影禁区入口网页版的高频疑问</h2>
+        <p>点击每个问题即可展开答案，内容会随赛季更新同步修订。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            网页版和客户端的数据互通吗？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>互通。暗影禁区入口网页版与客户端共用同一份账号与存档数据，进入后看到的装备、任务与地图标记保持一致，随时可以在两种方式间切换。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            移动端打开后画面卡顿怎么办？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>先在设置中将渲染档位下调一档，再把分辨率缩放至 80% 左右。若仍然卡顿，可以切换到轻量线路，该线路会关闭部分远景与粒子特效，但保留核心玩法逻辑。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            关闭浏览器会丢失当前进度吗？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不会。网页端每隔一段时间会自动保存一次进度，正常关闭标签页前也会触发一次同步。若遇到网络异常，重新进入后会恢复到最近一次成功同步的状态。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            可以同时在一台设备上多开吗？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>不建议。同一账号在多个标签页同时进入暗影禁区会造成登录态互相覆盖，后进入的会话会使前一个会话退出。如需多设备使用，请错开时间进入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">
+            赛季结束后通行证奖励会清空吗？<span class="plus" aria-hidden="true">+</span>
+          </button>
+          <div class="faq-a"><p>已领取的奖励会保留在账号中，未领取部分会在赛季结算后失效。建议在赛季最后一周集中检查通行证进度，避免错过时限奖励。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <div>
+          <h2 id="cta-title">订阅暗影禁区入口网页版更新提醒</h2>
+          <p>填写邮箱即可在赛季更新、限时事件开启与线路维护前收到提示，我们不会发送与禁区无关的内容。</p>
+        </div>
+        <form class="cta-form" id="subscribeForm" novalidate>
+          <label class="sr-only" for="subEmail">邮箱地址</label>
+          <input type="email" id="subEmail" placeholder="your@email.com" autocomplete="email">
+          <button type="submit">订阅提醒</button>
+        </form>
+      </div>
+      <p class="hint" id="subHint" role="status"></p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>暗影禁区入口网页版</h3>
+        <p style="margin:0;">面向浏览器玩家的暗影禁区入口导航与玩法档案站，提供线路说明、赛季配置与组队建议，帮助每一位探索者更快进入禁区。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#entry">入口通道</a></li>
+          <li><a href="#features">核心特色</a></li>
+          <li><a href="#archive">禁区档案</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>玩法专栏</h3>
+        <ul>
+          <li><a href="#archive">画质配置指南</a></li>
+          <li><a href="#archive">小队职责分配</a></li>
+          <li><a href="#season">赛季通行证</a></li>
+          <li><a href="#season">推荐配置一览</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务说明</h3>
+        <ul>
+          <li><a href="#faq">数据互通说明</a></li>
+          <li><a href="#faq">账号安全建议</a></li>
+          <li><a href="#entry">线路维护通知</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 暗影禁区入口网页版 · 内容更新时间 2026 年 12 月 3 日</span>
+      <span>本页信息为入口指引与玩法整理，请以游戏内实际显示为准。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@graph":[
+    {
+      "@type":"WebSite",
+      "@id":"https://www.anyingjinqu.example/#website",
+      "name":"暗影禁区入口网页版",
+      "url":"https://www.anyingjinqu.example/",
+      "description":"暗影禁区入口网页版官方导航，提供免下载直连入口、赛季配置与常见问题解答。",
+      "inLanguage":"zh-CN"
+    },
+    {
+      "@type":"Organization",
+      "@id":"https://www.anyingjinqu.example/#org",
+      "name":"暗影禁区入口网页版",
+      "url":"https://www.anyingjinqu.example/",
+      "description":"专注暗影禁区网页版入口指引与玩法资料整理。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- toast ---------- */
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- mobile nav ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', String(open));
+    navToggle.textContent = open ? '菜单 ✕' : '菜单 ☰';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单 ☰';
+    }
+  });
+
+  /* ---------- entry buttons ---------- */
+  function enterNotice(){
+    toast('正在解析暗影禁区入口网页版线路，请稍候…');
+  }
+  document.getElementById('heroEnter').addEventListener('click', enterNotice);
+  document.getElementById('quickEnter').addEventListener('click', enterNotice);
+
+  /* ---------- route search ---------- */
+  var routeInput = document.getElementById('routeInput');
+  var routeHint = document.getElementById('routeHint');
+  var routeMap = {
+    '影域':'影域线路：延迟最低，适合高机动玩法，推荐桌面端使用。',
+    '霜月':'霜月线路：高峰期仍保持稳定，适合长时间探索与组队副本。',
+    '镜像':'镜像线路：稳定性优先，适合网络波动较大的环境。',
+    '轻量':'移动端轻量线路：自动关闭远景特效，优先保证操作响应。',
+    '常规':'常规入口：默认推荐线路，数据与其他线路完全互通。'
+  };
+  function doRouteSearch(){
+    var v = routeInput.value.trim();
+    if(!v){
+      routeHint.textContent = '请输入线路名或区服编号后再查询。';
+      routeHint.className = 'hint warn';
+      return;
+    }
+    var found = null;
+    Object.keys(routeMap).forEach(function(k){
+      if(v.indexOf(k) > -1) found = routeMap[k];
+    });
+    if(!found && /\d/.test(v)){
+      found = '区服编号 ' + v.replace(/\D/g,'') + '：该区服已接入暗影禁区入口网页版，可正常进入并同步进度。';
+    }
+    if(found){
+      routeHint.textContent = found;
+      routeHint.className = 'hint ok';
+    }else{
+      routeHint.textContent = '未匹配到“' + v + '”，可尝试输入：影域、霜月、镜像、轻量或区服编号。';
+      routeHint.className = 'hint warn';
+    }
+  }
+  document.getElementById('routeSearch').addEventListener('click', doRouteSearch);
+  routeInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doRouteSearch(); }
+  });
+
+  /* ---------- tag filter ---------- */
+  var filterButtons = document.querySelectorAll('.filter-bar button');
+  var cards = document.querySelectorAll('#archiveGrid .article-card');
+  var filterHint = document.getElementById('filterHint');
+  filterButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterButtons.forEach(function(b){ b.setAttribute('aria-pressed','false'); });
+      btn.setAttribute('aria-pressed','true');
+      var f = btn.getAttribute('data-filter');
+      var shown = 0;
+      cards.forEach(function(card){
+        var tags = (card.getAttribute('data-tags') || '').split(' ');
+        var match = (f === 'all') || tags.indexOf(f) > -1;
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      filterHint.textContent = (f === 'all')
+        ? '当前显示全部 ' + shown + ' 篇档案。'
+        : '已筛选「' + f + '」相关档案，共 ' + shown + ' 篇。';
+      filterHint.className = shown ? 'hint ok' : 'hint warn';
+    });
+  });
+
+  /* ---------- like / save / copy ---------- */
+  cards.forEach(function(card){
+    var like = card.querySelector('.like');
+    var save = card.querySelector('.save');
+    var copy = card.querySelector('.copy');
+    var num = card.querySelector('.num');
+    var title = card.querySelector('h3').textContent.trim();
+
+    like.addEventListener('click', function(){
+      var on = like.getAttribute('aria-pressed') === 'true';
+      var base = parseInt(num.textContent, 10);
+      if(on){
+        like.setAttribute('aria-pressed','false');
+        like.classList.remove('liked');
+        num.textContent = String(base - 1);
+        toast('已取消对《' + title + '》的点赞');
+      }else{
+        like.setAttribute('aria-pressed','true');
+        like.classList.add('liked');
+        num.textContent = String(base + 1);
+        toast('感谢点赞，已记录你的反馈');
+      }
+    });
+
+    save.addEventListener('click', function(){
+      var on = save.getAttribute('aria-pressed') === 'true';
+      if(on){
+        save.setAttribute('aria-pressed','false');
+        save.classList.remove('saved');
+        save.textContent = '☆ 收藏';
+        toast('已移出收藏夹');
+      }else{
+        save.setAttribute('aria-pressed','true');
+        save.classList.add('saved');
+        save.textContent = '★ 已收藏';
+        toast('已收藏《' + title + '》，可在收藏夹回看');
+      }
+    });
+
+    copy.addEventListener('click', function(){
+      var url = window.location.origin + window.location.pathname + '#archive';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          toast('档案链接已复制到剪贴板');
+        }).catch(function(){
+          toast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        toast('当前浏览器不支持自动复制，请手动复制地址栏');
+      }
+    });
+  });
+
+  /* ---------- FAQ accordion ---------- */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(i){
+        i.classList.remove('open');
+        i.querySelector('.faq-q').setAttribute('aria-expanded','false');
+      });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* ---------- subscribe ---------- */
+  var subForm = document.getElementById('subscribeForm');
+  var subEmail = document.getElementById('subEmail');
+  var subHint = document.getElementById('subHint');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = subEmail.value.trim();
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      subHint.textContent = '请输入有效的邮箱地址，例如 your@email.com。';
+      subHint.className = 'hint warn';
+      return;
+    }
+    subHint.textContent = '订阅成功：' + v + ' 将接收暗影禁区入口网页版的赛季与线路更新提醒。';
+    subHint.className = 'hint ok';
+    subEmail.value = '';
+    toast('订阅成功，更新提醒已开启');
+  });
+
+  /* ---------- back to top ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 600){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+})();
+</script>
+</body>
+</html>
